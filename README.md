@@ -30,6 +30,8 @@ version 2 (25×25 modules), correction M, masque 2
   pénalités des masques : 0:529  1:499  2:487  3:583  4:676  5:699  6:589  7:666
 ```
 
+**Download:** [latest release](https://github.com/glime32/qr-a-la-main/releases/latest), built for Linux x86-64.
+
 ## What happens
 
 1. **Segments.** A QR code can encode digits (3 per 10 bits), uppercase alphanumerics (2 per 11 bits) or bytes. The text is split into segments by dynamic programming to minimise the total number of bits (switching modes costs a header, it's not always worth it). For non-ASCII text, an ECI header announces UTF-8; without it, some readers showed "ça" as ideograms.

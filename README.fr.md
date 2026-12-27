@@ -30,6 +30,8 @@ version 2 (25×25 modules), correction M, masque 2
   pénalités des masques : 0:529  1:499  2:487  3:583  4:676  5:699  6:589  7:666
 ```
 
+**Télécharger :** [dernière version](https://github.com/glime32/qr-a-la-main/releases/latest), déjà compilé pour Linux x86-64.
+
 ## Ce qui se passe
 
 1. **Segments.** Un QR peut coder des chiffres (3 par 10 bits), de l'alphanumérique majuscule (2 par 11 bits) ou des octets. Le texte est découpé en segments par programmation dynamique pour minimiser le nombre total de bits (changer de mode coûte un en-tête, ça ne vaut pas toujours le coup). Pour le texte non ASCII, un en-tête ECI annonce de l'UTF-8 ; sans lui, certains lecteurs affichaient « ça » en idéogrammes.
